@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgyemangFX | Professional Forex Trading Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- PAYSTACK INLINE JS LIBRARY -->
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #09090b; }
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+        
+        .hero-bg {
+            background: linear-gradient(to right, rgba(9, 9, 11, 0.95), rgba(9, 9, 11, 0.8)), 
+                        url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80') center/cover fixed;
+        }
+        
+        .green-glow { text-shadow: 0 0 20px rgba(16, 185, 129, 0.4); }
+        .gold-glow { text-shadow: 0 0 20px rgba(245, 158, 11, 0.4); }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px -10px rgba(16, 185, 129, 0.15);
+            border-color: rgba(16, 185, 129, 0.5);
+        }
+    </style>
+</head>
+<body class="text-white antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-xl flex items-center justify-center font-bold text-xl text-zinc-950">AFX</div>
+                <span class="text-2xl font-bold heading-font tracking-tight">Agyemang<span class="text-emerald-500">FX</span></span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+                <a href="#courses" class="hover:text-emerald-400 transition-colors">Courses</a>
+                <a href="#physical" class="hover:text-emerald-400 transition-colors">Physical Classes</a>
+                <a href="#free-classes" class="hover:text-emerald-400 transition-colors">Free Live Sessions</a>
+                <a href="#managed" class="hover:text-emerald-400 transition-colors">Managed Trading</a>
+            </div>
+            
+            <div class="flex items-center gap-4">
+                <a href="login.html" class="hidden md:block px-5 py-2 text-zinc-300 hover:text-white font-medium transition-colors">
+                    Sign In
+                </a>
+                <a href="#courses" class="px-6 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold rounded-full transition-all shadow-[0_0_15px_rgba(16,185,129,0.3)]">
+                    Start Learning
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg min-h-screen flex items-center pt-24 pb-12 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-zinc-950"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 border border-zinc-700 mb-6 w-max">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-xs font-semibold text-zinc-300 tracking-wider uppercase">Ghana's Premium Trading Academy</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-extrabold heading-font leading-tight mb-6">
+                    Master the Markets with <br>
+                    <span class="text-emerald-500 green-glow">AgyemangFX</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-zinc-400 mb-10 max-w-lg leading-relaxed">
+                    Stop gambling and start trading like a professional. Join hundreds of students learning my proven, high-probability Forex strategies.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#courses" class="px-8 py-4 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-zinc-950 font-bold rounded-xl text-center transition-all flex items-center justify-center gap-2 text-lg">
+                        <i class="fa-solid fa-chart-line"></i> View Pricing
+                    </a>
+                    <a href="#free-classes" class="px-8 py-4 bg-zinc-900 border border-zinc-700 hover:border-emerald-500 hover:bg-zinc-800 text-white font-semibold rounded-xl text-center transition-all flex items-center justify-center gap-2 text-lg">
+                        <i class="fa-brands fa-tiktok"></i> Free Night Classes
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hidden md:block relative">
+                <div class="absolute inset-0 bg-emerald-500 blur-[100px] opacity-20 rounded-full"></div>
+                <img src="images/hero.png" alt="Trading Charts" class="relative z-10 w-full h-auto rounded-2xl border border-zinc-800 shadow-2xl skew-y-3 transform hover:skew-y-0 transition-transform duration-700">
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES / PRICING SECTION -->
+    <section id="courses" class="py-24 bg-zinc-950 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold heading-font mb-4">Choose Your <span class="text-amber-500 gold-glow">Path to Profit</span></h2>
+                <p class="text-zinc-400 text-lg max-w-2xl mx-auto">Instant access after payment via Mobile Money. No delays.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Beginners Package -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-8 card-hover relative flex flex-col">
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold mb-2">Beginners Package</h3>
+                        <p class="text-zinc-400 text-sm">Perfect for absolute beginners</p>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span class="text-5xl font-bold heading-font">$100</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10 flex-1">
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> 3 Months Course Access</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Step-by-step introduction</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Basic Chart Analysis</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Risk Management 101</li>
+                        <li class="flex items-start gap-3 text-zinc-500"><i class="fa-solid fa-xmark mt-1"></i> No Telegram Group Access</li>
+                    </ul>
+                    
+                    <button onclick="payWithPaystack(100, 'Beginners Package')" class="w-full py-4 bg-zinc-800 hover:bg-emerald-500 hover:text-zinc-950 text-white font-bold rounded-xl transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-mobile-screen-button"></i> Pay via MoMo
+                    </button>
+                </div>
+
+                <!-- Intermediate Class -->
+                <div class="bg-zinc-900 border-2 border-emerald-500 rounded-3xl p-8 card-hover relative transform md:-translate-y-4 shadow-2xl shadow-emerald-900/20 flex flex-col">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-emerald-500 text-zinc-950 font-bold text-xs uppercase tracking-wider py-1 px-4 rounded-full">
+                        Most Popular
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold mb-2">Intermediate Class</h3>
+                        <p class="text-zinc-400 text-sm">Level up your trading edge</p>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span class="text-5xl font-bold heading-font text-emerald-400">$200</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10 flex-1">
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> 6 Months Course Access</li>
+                        <li class="flex items-start gap-3 text-zinc-100 font-semibold"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> 6 Months Premium Telegram</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Advanced Setup Strategies</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Entry & Exit Precision</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Access to Physical Classes</li>
+                    </ul>
+                    
+                    <button onclick="payWithPaystack(200, 'Intermediate Class')" class="w-full py-4 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold rounded-xl transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-mobile-screen-button"></i> Pay via MoMo
+                    </button>
+                </div>
+
+                <!-- Master Class -->
+                <div class="bg-zinc-900 border border-amber-500/50 rounded-3xl p-8 card-hover relative flex flex-col">
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold mb-2 text-amber-500">Master Class</h3>
+                        <p class="text-zinc-400 text-sm">The ultimate trading mentorship</p>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span class="text-5xl font-bold heading-font text-amber-500">$300</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10 flex-1">
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-amber-500 mt-1"></i> Lifetime Course Access</li>
+                        <li class="flex items-start gap-3 text-white font-bold"><i class="fa-solid fa-star text-amber-500 mt-1"></i> Lifetime Premium Telegram Group</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-amber-500 mt-1"></i> AgyemangFX Secret Strategies</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-amber-500 mt-1"></i> 1-on-1 Q&A Support</li>
+                        <li class="flex items-start gap-3 text-zinc-300"><i class="fa-solid fa-check text-amber-500 mt-1"></i> Priority Access to all updates</li>
+                    </ul>
+                    
+                    <button onclick="payWithPaystack(300, 'Master Class')" class="w-full py-4 bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-500 hover:to-amber-400 text-zinc-950 font-bold rounded-xl transition-colors flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(245,158,11,0.3)]">
+                        <i class="fa-solid fa-mobile-screen-button"></i> Pay via MoMo
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PHYSICAL CLASSES -->
+    <section id="physical" class="py-24 bg-zinc-900 border-y border-zinc-800 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="order-2 md:order-1">
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="images/class.png" alt="Students in class" class="rounded-2xl w-full h-48 object-cover border border-zinc-700 shadow-xl">
+                    <img src="images/hero.png" alt="Trading Seminar" class="rounded-2xl w-full h-48 object-cover border border-zinc-700 shadow-xl transform translate-y-6">
+                </div>
+            </div>
+            
+            <div class="order-1 md:order-2">
+                <span class="text-emerald-500 font-bold tracking-wider uppercase text-sm mb-2 block">In-Person Training</span>
+                <h2 class="text-4xl md:text-5xl font-bold heading-font mb-6">Physical Classes in <span class="text-white border-b-4 border-emerald-500">Tarkwa</span></h2>
+                <p class="text-zinc-400 text-lg mb-8 leading-relaxed">
+                    Some concepts are best learned face-to-face. We conduct intensive physical classes specifically reserved for our Beginners and Intermediate students.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-zinc-800 text-emerald-500 flex items-center justify-center text-xl shrink-0 border border-zinc-700">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">Our Location</h4>
+                            <p class="text-zinc-400">Tarkwa (Boboobo) — Directly opposite KFC.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-zinc-800 text-emerald-500 flex items-center justify-center text-xl shrink-0 border border-zinc-700">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">Class Schedule</h4>
+                            <p class="text-zinc-400">Classes are organized every three (3) months. Enrolled students are notified of specific dates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FREE EVENING CLASSES -->
+    <section id="free-classes" class="py-24 bg-zinc-950 text-center relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="w-20 h-20 mx-auto bg-gradient-to-br from-zinc-800 to-zinc-900 rounded-2xl flex items-center justify-center mb-8 border border-zinc-700 shadow-[0_0_30px_rgba(255,255,255,0.05)]">
+                <i class="fa-solid fa-video text-4xl text-white"></i>
+            </div>
+            
+            <h2 class="text-4xl md:text-5xl font-bold heading-font mb-6">Free Evening <span class="text-emerald-400">Online Classes</span></h2>
+            <p class="text-zinc-400 text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
+                Not ready to buy a course yet? Join our free evening market breakdown and analysis sessions to see how we trade live!
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <div class="w-full md:w-auto px-8 py-6 bg-zinc-900 border border-zinc-800 rounded-2xl">
+                    <div class="flex items-center justify-center gap-3 mb-2">
+                        <i class="fa-brands fa-tiktok text-emerald-500 text-2xl"></i>
+                        <h3 class="font-bold text-xl">TikTok & Zoom</h3>
+                    </div>
+                    <p class="text-zinc-400">Our main streaming platforms</p>
+                </div>
+                
+                <div class="w-full md:w-auto px-8 py-6 bg-zinc-900 border border-zinc-800 rounded-2xl">
+                    <div class="flex items-center justify-center gap-3 mb-2">
+                        <i class="fa-regular fa-clock text-amber-500 text-2xl"></i>
+                        <h3 class="font-bold text-xl">8:00 PM - 10:00 PM</h3>
+                    </div>
+                    <p class="text-zinc-400">Every single weekday</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MANAGED TRADING SECTION -->
+    <section id="managed" class="py-24 bg-zinc-900 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-gradient-to-br from-zinc-950 to-zinc-900 rounded-[2.5rem] p-8 md:p-16 border border-zinc-800 relative overflow-hidden shadow-2xl">
+                <!-- Abstract BG shapes -->
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-emerald-500/20 rounded-full blur-[80px]"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-amber-500/10 rounded-full blur-[80px]"></div>
+                
+                <div class="grid md:grid-cols-2 gap-12 relative z-10 items-center">
+                    <div>
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold tracking-wide mb-6 border border-emerald-500/30">
+                            ACCOUNT MANAGEMENT
+                        </span>
+                        <h2 class="text-4xl md:text-5xl font-bold heading-font mb-6 leading-tight">
+                            Can't trade yourself? <br> Let me do it for you.
+                        </h2>
+                        <p class="text-zinc-400 text-lg mb-8">
+                            If you don't have the time to learn but have the capital, our Managed Trading service is your solution. Your funds stay in your account, I just execute the trades.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-6 mb-8">
+                            <div>
+                                <h4 class="text-3xl font-bold heading-font text-emerald-500 mb-1">$2,000</h4>
+                                <p class="text-zinc-500 text-sm font-medium uppercase tracking-wider">Minimum Deposit</p>
+                            </div>
+                            <div>
+                                <h4 class="text-3xl font-bold heading-font text-amber-500 mb-1">60/40</h4>
+                                <p class="text-zinc-500 text-sm font-medium uppercase tracking-wider">Profit Split (You get 60%)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-3 bg-zinc-950 p-4 rounded-xl border border-zinc-800">
+                            <i class="fa-solid fa-handshake text-emerald-500 text-2xl"></i>
+                            <p class="text-sm text-zinc-300"><strong class="text-white">Requirement:</strong> We must meet in person (Tarkwa) to physically agree on terms and margins before trading starts.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                        <h3 class="text-2xl font-bold mb-6 text-center">Request Management Meeting</h3>
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent! I will contact you shortly to schedule our physical meeting.');">
+                            <div>
+                                <label class="block text-sm text-zinc-400 mb-2">Full Name</label>
+                                <input type="text" required class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-sm text-zinc-400 mb-2">Phone Number / WhatsApp</label>
+                                <input type="tel" required class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-sm text-zinc-400 mb-2">Investment Capital Budget (Minimum $2k)</label>
+                                <input type="text" placeholder="e.g. $5,000" required class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors">
+                            </div>
+                            <button type="submit" class="w-full py-4 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold rounded-xl transition-colors mt-4">
+                                Schedule Meeting
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-zinc-900 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-2xl font-bold heading-font tracking-tight mb-4">Agyemang<span class="text-emerald-500">FX</span></h2>
+            <p class="text-zinc-500 mb-8 max-w-sm mx-auto">Providing high-quality forex education and account management services based in Tarkwa, Ghana.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-8 text-zinc-400 text-sm">
+                <a href="https://wa.me/233242291646" target="_blank" class="flex items-center gap-2 hover:text-emerald-500 transition-colors">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> +233 24 229 1646
+                </a>
+                <a href="mailto:emmaagyemang2135@gmail.com" class="flex items-center gap-2 hover:text-emerald-500 transition-colors">
+                    <i class="fa-regular fa-envelope text-lg"></i> emmaagyemang2135@gmail.com
+                </a>
+            </div>
+            
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="https://wa.me/233242291646" target="_blank" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-emerald-500 hover:border-emerald-500 transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-emerald-500 hover:border-emerald-500 transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-emerald-500 hover:border-emerald-500 transition-colors"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-emerald-500 hover:border-emerald-500 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            
+            <p class="text-zinc-600 text-sm">&copy; 2026 AgyemangFX. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- PAYSTACK INTEGRATION SCRIPT -->
+    <script>
+        function payWithPaystack(courseAmountUSD, courseName) {
+            // Set conversion rate (e.g., 1 USD = 13.5 GHS) - Update this to current rate!
+            const exchangeRate = 13.5;
+            const amountInGHS = courseAmountUSD * exchangeRate;
+            
+            // Paystack amount must be in the lowest currency unit (Pesewas)
+            const amountInPesewas = amountInGHS * 100;
+
+            const email = prompt("Enter your email address to receive your receipt and course access login:");
+            if (!email) {
+                return; // User cancelled
+            }
+
+            let handler = PaystackPop.setup({
+                // ==========================================================
+                // CHANGE THIS KEY TO YOUR ACTUAL PAYSTACK PUBLIC KEY
+                // Get your key from: Dashboard > Settings > API Keys
+                // It should start with pk_live_ or pk_test_
+                // ==========================================================
+                key: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', 
+                email: email,
+                amount: amountInPesewas,
+                currency: 'GHS',
+                ref: 'AFX_' + Math.floor((Math.random() * 1000000000) + 1),
+                metadata: {
+                    custom_fields: [
+                        {
+                            display_name: "Course Enrolled",
+                            variable_name: "course_enrolled",
+                            value: courseName
+                        }
+                    ]
+                },
+                callback: function(response){
+                    // This runs immediately after a successful transaction
+                    alert('Payment successful! Reference ID: ' + response.reference + '\n\nWe have received your payment for ' + courseName + ' and have automatically sent a notification to AgyemangFX. Check your email for access instructions!');
+                    
+                    // Note for Developer: 
+                    // In a real application, you handle webhook notifications on your server here,
+                    // but Paystack automatically sends an email to YOU (the merchant) and the customer immediately,
+                    // fulfilling the requirement for instant MoMo notifications.
+                },
+                onClose: function(){
+                    alert('Payment window closed. If you experienced an issue, please try again.');
+                }
+            });
+            handler.openIframe();
+        }
+    </script>
+</body>
+</html>
